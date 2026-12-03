@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MONSTER ENERGY | Manage Stock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">MONSTER <span>ENERGY</span></a>
+    <div class="nav-links">
+      <a href="index.html">Drinks</a>
+      <a href="admin.html" class="active">Manage Stock</a>
+      <a href="index.html#cartPanel" class="cart-badge">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </nav>
+
+  <main class="container admin-layout">
+    <form id="addDrinkForm" class="card">
+      <h3>ADD NEW FLAVOR</h3>
+      <input type="text" id="name" placeholder="Flavor Name (e.g., Pipeline Punch)" required>
+      <select id="series">
+        <option value="Original">Original</option>
+        <option value="Ultra">Ultra</option>
+        <option value="Juice">Juice</option>
+      </select>
+      <input type="text" id="caffeine" placeholder="Caffeine (e.g., 160mg)" required>
+      <input type="number" id="calories" placeholder="Calories (e.g., 10)" min="0" required>
+      <input type="number" step="0.01" id="price" placeholder="Price (e.g., 2.99)" min="0.5" required>
+      <input type="color" id="color" value="#95d600" title="Can Accent Color">
+      <input type="text" id="tagline" placeholder="Short description" required>
+      <button type="submit" class="btn-neon full-width">PUBLISH FLAVOR</button>
+    </form>
+
+    <div class="card">
+      <div class="toolbar">
+        <h3>INVENTORY RECORDS</h3>
+        <span id="apiStatus" class="status-pill">Loading...</span>
+      </div>
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Series</th><th>Price</th><th>Action</th></tr>
+        </thead>
+        <tbody id="adminTableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

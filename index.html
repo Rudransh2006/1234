@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MONSTER ENERGY | Unleash The Beast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">MONSTER <span>ENERGY</span></a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Drinks</a>
+      <a href="admin.html">Manage Stock</a>
+      <a href="#cartPanel" class="cart-badge">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <p class="eyebrow">UNLEASH THE BEAST</p>
+      <h1>FUEL YOUR <span>LIMITS</span></h1>
+      <p>160mg caffeine, B-vitamins, and taurine engineered for maximum intensity.</p>
+      <a href="#catalog" class="btn-neon">SHOP FLAVORS</a>
+    </div>
+  </header>
+
+  <main id="catalog" class="container">
+    <div class="toolbar">
+      <div>
+        <h2>ALL <span>FLAVORS</span></h2>
+        <span id="apiStatus" class="status-pill">Loading...</span>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-series="All">All</button>
+        <button class="filter-btn" data-series="Original">Original</button>
+        <button class="filter-btn" data-series="Ultra">Ultra</button>
+        <button class="filter-btn" data-series="Juice">Juice</button>
+      </div>
+    </div>
+
+    <div id="productsGrid" class="grid"></div>
+
+    <section id="cartPanel" class="cart-panel">
+      <div class="toolbar">
+        <h3>YOUR CRATE</h3>
+        <button id="clearCartBtn" class="btn-del">Clear</button>
+      </div>
+      <ul id="cartItems"></ul>
+      <div class="toolbar">
+        <strong>Total: $<span id="cartTotal">0.00</span></strong>
+        <button id="checkoutBtn" class="btn-neon">CHECKOUT</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

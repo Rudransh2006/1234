@@ -1,0 +1,44 @@
+{
+  "drinks": [
+    {
+      "id": "1",
+      "name": "Monster Energy Original",
+      "series": "Original",
+      "caffeine": "160mg",
+      "calories": 210,
+      "price": 2.99,
+      "color": "#95d600",
+      "tagline": "Tear into a can of the meanest energy drink on the planet."
+    },
+    {
+      "id": "2",
+      "name": "Zero Ultra",
+      "series": "Ultra",
+      "caffeine": "150mg",
+      "calories": 10,
+      "price": 2.99,
+      "color": "#e2e8f0",
+      "tagline": "Zero sugar, lighter citrus flavor with a full load of Monster energy blend."
+    },
+    {
+      "id": "3",
+      "name": "Mango Loco",
+      "series": "Juice",
+      "caffeine": "152mg",
+      "calories": 230,
+      "price": 3.29,
+      "color": "#38bdf8",
+      "tagline": "A heavenly blend of exotic juices with our world-famous energy blend."
+    },
+    {
+      "id": "4",
+      "name": "Ultra Violet",
+      "series": "Ultra",
+      "caffeine": "150mg",
+      "calories": 10,
+      "price": 2.99,
+      "color": "#a855f7",
+      "tagline": "Crisp, sweet, and tart citrus-grape flavor with zero sugar."
+    }
+  ]
+}

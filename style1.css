@@ -1,0 +1,51 @@
+:root { --bg: #09090b; --card: #121215; --border: #27272a; --neon: #95d600; --text: #f8fafc; --muted: #a1a1aa; }
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+body { background: var(--bg); color: var(--text); line-height: 1.5; }
+
+/* Nav & Hero */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 6%; background: #000; border-bottom: 2px solid var(--neon); position: sticky; top: 0; z-index: 10; }
+.logo { font-size: 1.5rem; font-weight: 900; letter-spacing: 2px; color: var(--text); text-decoration: none; }
+.logo span, h1 span, h2 span { color: var(--neon); }
+.nav-links { display: flex; gap: 1.2rem; align-items: center; }
+.nav-links a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 0.85rem; text-transform: uppercase; }
+.nav-links a.active, .nav-links a:hover { color: var(--neon); }
+.cart-badge { background: #18181b; padding: 0.4rem 0.8rem; border-radius: 4px; border: 1px solid var(--neon); }
+
+.hero { padding: 4rem 8%; background: radial-gradient(circle at right, rgba(149, 214, 0, 0.2), #09090b 65%); border-bottom: 1px solid var(--border); }
+.eyebrow { color: var(--neon); font-weight: 800; letter-spacing: 3px; font-size: 0.85rem; }
+.hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 900; margin: 0.4rem 0 0.8rem; }
+.hero p { color: var(--muted); max-width: 480px; margin-bottom: 1.5rem; }
+
+/* Buttons & Containers */
+.container { max-width: 1100px; margin: 2.5rem auto; padding: 0 1.5rem; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.status-pill { font-size: 0.75rem; color: var(--muted); }
+.btn-neon { display: inline-block; background: var(--neon); color: #000; padding: 0.7rem 1.4rem; font-weight: 800; text-decoration: none; border: none; border-radius: 4px; cursor: pointer; }
+.btn-del { background: #ef4444; color: #fff; border: none; padding: 0.35rem 0.75rem; border-radius: 4px; cursor: pointer; font-weight: 700; }
+.full-width { width: 100%; margin-top: 0.5rem; }
+
+/* Grid & Drink Cards */
+.filters { display: flex; gap: 0.4rem; }
+.filter-btn { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 0.45rem 0.9rem; border-radius: 4px; cursor: pointer; font-weight: 700; }
+.filter-btn.active { background: var(--neon); color: #000; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
+.drink-card, .card, .cart-panel { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.4rem; }
+.drink-card { display: flex; flex-direction: column; justify-content: space-between; }
+.drink-card:hover { border-color: var(--neon); }
+.can-graphic { height: 105px; width: 52px; margin: 0 auto 1rem; border-radius: 8px; border-top: 4px solid #cbd5e1; border-bottom: 4px solid #94a3b8; display: flex; align-items: center; justify-content: center; font-weight: 900; color: #000; font-size: 1.8rem; }
+.specs { font-size: 0.8rem; color: var(--neon); font-weight: 600; margin: 0.3rem 0 0.6rem; }
+.tagline { font-size: 0.85rem; color: var(--muted); margin-bottom: 1.2rem; }
+.card-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 0.8rem; border-top: 1px solid var(--border); }
+
+/* Cart & Admin */
+.cart-panel { margin-top: 2.5rem; border-color: var(--neon); }
+#cartItems { list-style: none; margin-bottom: 1rem; }
+#cartItems li { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid var(--border); }
+
+.admin-layout { display: grid; grid-template-columns: 1fr 1.5fr; gap: 2rem; }
+@media (max-width: 768px) { .admin-layout { grid-template-columns: 1fr; } }
+input, select { width: 100%; padding: 0.65rem; margin: 0.4rem 0; background: var(--bg); border: 1px solid var(--border); border-radius: 4px; color: var(--text); }
+input[type="color"] { height: 40px; padding: 0.2rem; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.7rem; text-align: left; border-bottom: 1px solid var(--border); }
